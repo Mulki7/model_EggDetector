@@ -1,0 +1,1802 @@
+{
+  "confusion_matrix": [
+    [
+      9,
+      0,
+      0
+    ],
+    [
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      12
+    ]
+  ],
+  "class_order": [
+    "Bukan_Telur",
+    "Retak",
+    "Utuh"
+  ],
+  "classification_report": {
+    "Bukan_Telur": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "Retak": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "Utuh": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 28.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 28.0
+    }
+  },
+  "test_accuracy": 1.0,
+  "sample_predictions": [
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181406.jpg",
+      "egg_id": "IMG_20260812_181406.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9978961944580078,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181958.jpg",
+      "egg_id": "IMG_20260812_181958.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9973214268684387,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182014.jpg",
+      "egg_id": "IMG_20260812_182014.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9986856579780579,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182027.jpg",
+      "egg_id": "IMG_20260812_182027.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9990164041519165,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182251.jpg",
+      "egg_id": "IMG_20260812_182251.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9971368312835693,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182256.jpg",
+      "egg_id": "IMG_20260812_182256.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9971646666526794,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182343.jpg",
+      "egg_id": "IMG_20260812_182343.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9978936314582825,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182358.jpg",
+      "egg_id": "IMG_20260812_182358.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.9976099729537964,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182402.jpg",
+      "egg_id": "IMG_20260812_182402.jpg",
+      "true_label": "Bukan_Telur",
+      "pred_label": "Bukan_Telur",
+      "confidence": 0.998988687992096,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur004_sisi1.jpg",
+      "egg_id": "telur004",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.9826483726501465,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur004_sisi2.jpg",
+      "egg_id": "telur004",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.9500563740730286,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur006_sisi1.jpg",
+      "egg_id": "telur006",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.9221676588058472,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur006_sisi2.jpg",
+      "egg_id": "telur006",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.9075841903686523,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur006_sisi3.jpg",
+      "egg_id": "telur006",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.9757999777793884,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur030_sisi1.jpg",
+      "egg_id": "telur030",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.8471528887748718,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Retak\\telur033_sisi1.jpg",
+      "egg_id": "telur033",
+      "true_label": "Retak",
+      "pred_label": "Retak",
+      "confidence": 0.6782639622688293,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi1.jpg",
+      "egg_id": "telur004",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9627393484115601,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi2.jpg",
+      "egg_id": "telur004",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9885780811309814,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi3.jpg",
+      "egg_id": "telur004",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9046599864959717,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi4.jpg",
+      "egg_id": "telur004",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9156850576400757,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi1.jpg",
+      "egg_id": "telur006",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9457245469093323,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi2.jpg",
+      "egg_id": "telur006",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9690420031547546,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi3.jpg",
+      "egg_id": "telur006",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9720650315284729,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi4.jpg",
+      "egg_id": "telur006",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9284600615501404,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi1.jpg",
+      "egg_id": "telur030",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9001831412315369,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi2.jpg",
+      "egg_id": "telur030",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9257757663726807,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi3.jpg",
+      "egg_id": "telur030",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9463710188865662,
+      "correct": true
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi4.jpg",
+      "egg_id": "telur030",
+      "true_label": "Utuh",
+      "pred_label": "Utuh",
+      "confidence": 0.9792147874832153,
+      "correct": true
+    }
+  ],
+  "split_details": [
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181410.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_181410.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181416.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_181416.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181917.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_181917.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182001.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182001.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182002.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182002.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182010.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182010.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182011.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182011.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182029.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182029.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182049.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182049.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182050.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182050.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182052.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182052.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182101.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182101.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182105.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182105.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182111.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182111.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182112.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182112.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182144.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182144.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182152.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182152.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182211.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182211.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182214.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182214.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182217.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182217.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182254.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182254.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182322.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182322.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182326.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182326.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182337.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182337.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182344.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182344.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182351.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182351.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182354.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182354.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182405.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182405.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182414.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182414.jpg",
+      "label": "Bukan_Telur",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur001_sisi1.jpg",
+      "egg_id": "retak_telur001",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur001_sisi2.jpg",
+      "egg_id": "retak_telur001",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur002_sisi1.jpg",
+      "egg_id": "retak_telur002",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur002_sisi2.jpg",
+      "egg_id": "retak_telur002",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur003_sisi1.jpg",
+      "egg_id": "retak_telur003",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur005_sisi1.jpg",
+      "egg_id": "retak_telur005",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur005_sisi2.jpg",
+      "egg_id": "retak_telur005",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur007_sisi1.jpg",
+      "egg_id": "retak_telur007",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur007_sisi2.jpg",
+      "egg_id": "retak_telur007",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur007_sisi3.jpg",
+      "egg_id": "retak_telur007",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur007_sisi4.jpg",
+      "egg_id": "retak_telur007",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur008_sisi1.jpg",
+      "egg_id": "retak_telur008",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur008_sisi2.jpg",
+      "egg_id": "retak_telur008",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur008_sisi3.jpg",
+      "egg_id": "retak_telur008",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur008_sisi4.jpg",
+      "egg_id": "retak_telur008",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur009_sisi1.jpg",
+      "egg_id": "retak_telur009",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur010_sisi1.jpg",
+      "egg_id": "retak_telur010",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur010_sisi2.jpg",
+      "egg_id": "retak_telur010",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur013_sisi1.jpg",
+      "egg_id": "retak_telur013",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur014_sisi1.jpg",
+      "egg_id": "retak_telur014",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur014_sisi2.jpg",
+      "egg_id": "retak_telur014",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur014_sisi3.jpg",
+      "egg_id": "retak_telur014",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur016_sisi1.jpg",
+      "egg_id": "retak_telur016",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur016_sisi2.jpg",
+      "egg_id": "retak_telur016",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur016_sisi3.jpg",
+      "egg_id": "retak_telur016",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur016_sisi4.jpg",
+      "egg_id": "retak_telur016",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur017_sisi1.jpg",
+      "egg_id": "retak_telur017",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur018_sisi1.jpg",
+      "egg_id": "retak_telur018",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur019_sisi1.jpg",
+      "egg_id": "retak_telur019",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur020_sisi1.jpg",
+      "egg_id": "retak_telur020",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur020_sisi2.jpg",
+      "egg_id": "retak_telur020",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur021_sisi1.jpg",
+      "egg_id": "retak_telur021",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur021_sisi2.jpg",
+      "egg_id": "retak_telur021",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur021_sisi3.jpg",
+      "egg_id": "retak_telur021",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur021_sisi4.jpg",
+      "egg_id": "retak_telur021",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur023_sisi1.jpg",
+      "egg_id": "retak_telur023",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur023_sisi2.jpg",
+      "egg_id": "retak_telur023",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur024_sisi1.jpg",
+      "egg_id": "retak_telur024",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur024_sisi2.jpg",
+      "egg_id": "retak_telur024",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur026_sisi1.jpg",
+      "egg_id": "retak_telur026",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur026_sisi2.jpg",
+      "egg_id": "retak_telur026",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur028_sisi1.jpg",
+      "egg_id": "retak_telur028",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur028_sisi2.jpg",
+      "egg_id": "retak_telur028",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur028_sisi3.jpg",
+      "egg_id": "retak_telur028",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur029_sisi1.jpg",
+      "egg_id": "retak_telur029",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur029_sisi2.jpg",
+      "egg_id": "retak_telur029",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur031_sisi1.jpg",
+      "egg_id": "retak_telur031",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur031_sisi2.jpg",
+      "egg_id": "retak_telur031",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur031_sisi3.jpg",
+      "egg_id": "retak_telur031",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur032_sisi1.jpg",
+      "egg_id": "retak_telur032",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur032_sisi2.jpg",
+      "egg_id": "retak_telur032",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur032_sisi3.jpg",
+      "egg_id": "retak_telur032",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur034_sisi1.jpg",
+      "egg_id": "retak_telur034",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur034_sisi2.jpg",
+      "egg_id": "retak_telur034",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur035_sisi1.jpg",
+      "egg_id": "retak_telur035",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur035_sisi2.jpg",
+      "egg_id": "retak_telur035",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur035_sisi3.jpg",
+      "egg_id": "retak_telur035",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur036_sisi1.jpg",
+      "egg_id": "retak_telur036",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur037_sisi1.jpg",
+      "egg_id": "retak_telur037",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur039_sisi1.jpg",
+      "egg_id": "retak_telur039",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur040_sisi1.jpg",
+      "egg_id": "retak_telur040",
+      "label": "Retak",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur001_sisi1.jpg",
+      "egg_id": "utuh_telur001",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur001_sisi2.jpg",
+      "egg_id": "utuh_telur001",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur001_sisi3.jpg",
+      "egg_id": "utuh_telur001",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur001_sisi4.jpg",
+      "egg_id": "utuh_telur001",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur002_sisi1.jpg",
+      "egg_id": "utuh_telur002",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur002_sisi2.jpg",
+      "egg_id": "utuh_telur002",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur002_sisi3.jpg",
+      "egg_id": "utuh_telur002",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur002_sisi4.jpg",
+      "egg_id": "utuh_telur002",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur003_sisi1.jpg",
+      "egg_id": "utuh_telur003",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur003_sisi2.jpg",
+      "egg_id": "utuh_telur003",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur003_sisi3.jpg",
+      "egg_id": "utuh_telur003",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur003_sisi4.jpg",
+      "egg_id": "utuh_telur003",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur005_sisi1.jpg",
+      "egg_id": "utuh_telur005",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur005_sisi2.jpg",
+      "egg_id": "utuh_telur005",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur005_sisi3.jpg",
+      "egg_id": "utuh_telur005",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur005_sisi4.jpg",
+      "egg_id": "utuh_telur005",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur007_sisi1.jpg",
+      "egg_id": "utuh_telur007",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur007_sisi2.jpg",
+      "egg_id": "utuh_telur007",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur007_sisi3.jpg",
+      "egg_id": "utuh_telur007",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur007_sisi4.jpg",
+      "egg_id": "utuh_telur007",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur008_sisi1.jpg",
+      "egg_id": "utuh_telur008",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur008_sisi2.jpg",
+      "egg_id": "utuh_telur008",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur008_sisi3.jpg",
+      "egg_id": "utuh_telur008",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur008_sisi4.jpg",
+      "egg_id": "utuh_telur008",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur009_sisi1.jpg",
+      "egg_id": "utuh_telur009",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur009_sisi2.jpg",
+      "egg_id": "utuh_telur009",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur009_sisi3.jpg",
+      "egg_id": "utuh_telur009",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur009_sisi4.jpg",
+      "egg_id": "utuh_telur009",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur010_sisi1.jpg",
+      "egg_id": "utuh_telur010",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur013_sisi1.jpg",
+      "egg_id": "utuh_telur013",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur013_sisi2.jpg",
+      "egg_id": "utuh_telur013",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur013_sisi3.jpg",
+      "egg_id": "utuh_telur013",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur013_sisi4.jpg",
+      "egg_id": "utuh_telur013",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur014_sisi1.jpg",
+      "egg_id": "utuh_telur014",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur014_sisi2.jpg",
+      "egg_id": "utuh_telur014",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur014_sisi3.jpg",
+      "egg_id": "utuh_telur014",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur014_sisi4.jpg",
+      "egg_id": "utuh_telur014",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur016_sisi1.jpg",
+      "egg_id": "utuh_telur016",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur016_sisi2.jpg",
+      "egg_id": "utuh_telur016",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur016_sisi3.jpg",
+      "egg_id": "utuh_telur016",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur016_sisi4.jpg",
+      "egg_id": "utuh_telur016",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur017_sisi1.jpg",
+      "egg_id": "utuh_telur017",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur017_sisi2.jpg",
+      "egg_id": "utuh_telur017",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur017_sisi3.jpg",
+      "egg_id": "utuh_telur017",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur017_sisi4.jpg",
+      "egg_id": "utuh_telur017",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur018_sisi1.jpg",
+      "egg_id": "utuh_telur018",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur018_sisi2.jpg",
+      "egg_id": "utuh_telur018",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur018_sisi3.jpg",
+      "egg_id": "utuh_telur018",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur018_sisi4.jpg",
+      "egg_id": "utuh_telur018",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur019_sisi1.jpg",
+      "egg_id": "utuh_telur019",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur019_sisi2.jpg",
+      "egg_id": "utuh_telur019",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur019_sisi3.jpg",
+      "egg_id": "utuh_telur019",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur019_sisi4.jpg",
+      "egg_id": "utuh_telur019",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur020_sisi1.jpg",
+      "egg_id": "utuh_telur020",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur020_sisi2.jpg",
+      "egg_id": "utuh_telur020",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur020_sisi3.jpg",
+      "egg_id": "utuh_telur020",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur020_sisi4.jpg",
+      "egg_id": "utuh_telur020",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur021_sisi1.jpg",
+      "egg_id": "utuh_telur021",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur021_sisi2.jpg",
+      "egg_id": "utuh_telur021",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur021_sisi3.jpg",
+      "egg_id": "utuh_telur021",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur021_sisi4.jpg",
+      "egg_id": "utuh_telur021",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur023_sisi1.jpg",
+      "egg_id": "utuh_telur023",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur023_sisi2.jpg",
+      "egg_id": "utuh_telur023",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur023_sisi3.jpg",
+      "egg_id": "utuh_telur023",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur023_sisi4.jpg",
+      "egg_id": "utuh_telur023",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur024_sisi1.jpg",
+      "egg_id": "utuh_telur024",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur024_sisi2.jpg",
+      "egg_id": "utuh_telur024",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur024_sisi3.jpg",
+      "egg_id": "utuh_telur024",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur024_sisi4.jpg",
+      "egg_id": "utuh_telur024",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur026_sisi1.jpg",
+      "egg_id": "utuh_telur026",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur026_sisi2.jpg",
+      "egg_id": "utuh_telur026",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur026_sisi3.jpg",
+      "egg_id": "utuh_telur026",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur026_sisi4.jpg",
+      "egg_id": "utuh_telur026",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur028_sisi1.jpg",
+      "egg_id": "utuh_telur028",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur028_sisi2.jpg",
+      "egg_id": "utuh_telur028",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur028_sisi3.jpg",
+      "egg_id": "utuh_telur028",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur028_sisi4.jpg",
+      "egg_id": "utuh_telur028",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur029_sisi1.jpg",
+      "egg_id": "utuh_telur029",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur029_sisi2.jpg",
+      "egg_id": "utuh_telur029",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur029_sisi3.jpg",
+      "egg_id": "utuh_telur029",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur029_sisi4.jpg",
+      "egg_id": "utuh_telur029",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur031_sisi1.jpg",
+      "egg_id": "utuh_telur031",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur031_sisi2.jpg",
+      "egg_id": "utuh_telur031",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur031_sisi3.jpg",
+      "egg_id": "utuh_telur031",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur031_sisi4.jpg",
+      "egg_id": "utuh_telur031",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur032_sisi1.jpg",
+      "egg_id": "utuh_telur032",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur032_sisi2.jpg",
+      "egg_id": "utuh_telur032",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur032_sisi3.jpg",
+      "egg_id": "utuh_telur032",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur032_sisi4.jpg",
+      "egg_id": "utuh_telur032",
+      "label": "Utuh",
+      "split": "Train"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182023.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182023.jpg",
+      "label": "Bukan_Telur",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182025.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182025.jpg",
+      "label": "Bukan_Telur",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182103.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182103.jpg",
+      "label": "Bukan_Telur",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182115.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182115.jpg",
+      "label": "Bukan_Telur",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182330.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182330.jpg",
+      "label": "Bukan_Telur",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182409.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182409.jpg",
+      "label": "Bukan_Telur",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur011_sisi1.jpg",
+      "egg_id": "retak_telur011",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur012_sisi1.jpg",
+      "egg_id": "retak_telur012",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur012_sisi2.jpg",
+      "egg_id": "retak_telur012",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur015_sisi1.jpg",
+      "egg_id": "retak_telur015",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur015_sisi2.jpg",
+      "egg_id": "retak_telur015",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur015_sisi3.jpg",
+      "egg_id": "retak_telur015",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur022_sisi1.jpg",
+      "egg_id": "retak_telur022",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur022_sisi2.jpg",
+      "egg_id": "retak_telur022",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur025_sisi1.jpg",
+      "egg_id": "retak_telur025",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur025_sisi2.jpg",
+      "egg_id": "retak_telur025",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur025_sisi3.jpg",
+      "egg_id": "retak_telur025",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur027_sisi1.jpg",
+      "egg_id": "retak_telur027",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur027_sisi2.jpg",
+      "egg_id": "retak_telur027",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur038_sisi1.jpg",
+      "egg_id": "retak_telur038",
+      "label": "Retak",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur011_sisi1.jpg",
+      "egg_id": "utuh_telur011",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur011_sisi2.jpg",
+      "egg_id": "utuh_telur011",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur011_sisi3.jpg",
+      "egg_id": "utuh_telur011",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur011_sisi4.jpg",
+      "egg_id": "utuh_telur011",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur012_sisi1.jpg",
+      "egg_id": "utuh_telur012",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur012_sisi2.jpg",
+      "egg_id": "utuh_telur012",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur012_sisi3.jpg",
+      "egg_id": "utuh_telur012",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur012_sisi4.jpg",
+      "egg_id": "utuh_telur012",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur015_sisi1.jpg",
+      "egg_id": "utuh_telur015",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur015_sisi2.jpg",
+      "egg_id": "utuh_telur015",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur015_sisi3.jpg",
+      "egg_id": "utuh_telur015",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur015_sisi4.jpg",
+      "egg_id": "utuh_telur015",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur022_sisi1.jpg",
+      "egg_id": "utuh_telur022",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur022_sisi2.jpg",
+      "egg_id": "utuh_telur022",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur022_sisi3.jpg",
+      "egg_id": "utuh_telur022",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur022_sisi4.jpg",
+      "egg_id": "utuh_telur022",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur025_sisi1.jpg",
+      "egg_id": "utuh_telur025",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur025_sisi2.jpg",
+      "egg_id": "utuh_telur025",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur025_sisi3.jpg",
+      "egg_id": "utuh_telur025",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur025_sisi4.jpg",
+      "egg_id": "utuh_telur025",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur027_sisi1.jpg",
+      "egg_id": "utuh_telur027",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur027_sisi2.jpg",
+      "egg_id": "utuh_telur027",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur027_sisi3.jpg",
+      "egg_id": "utuh_telur027",
+      "label": "Utuh",
+      "split": "Val"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181406.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_181406.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_181958.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_181958.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182014.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182014.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182027.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182027.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182251.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182251.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182256.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182256.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182343.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182343.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182358.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182358.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Bukan_Telur\\IMG_20260812_182402.jpg",
+      "egg_id": "bukan_telur_IMG_20260812_182402.jpg",
+      "label": "Bukan_Telur",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur004_sisi1.jpg",
+      "egg_id": "retak_telur004",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur004_sisi2.jpg",
+      "egg_id": "retak_telur004",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur006_sisi1.jpg",
+      "egg_id": "retak_telur006",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur006_sisi2.jpg",
+      "egg_id": "retak_telur006",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur006_sisi3.jpg",
+      "egg_id": "retak_telur006",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur030_sisi1.jpg",
+      "egg_id": "retak_telur030",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Retak\\telur033_sisi1.jpg",
+      "egg_id": "retak_telur033",
+      "label": "Retak",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi1.jpg",
+      "egg_id": "utuh_telur004",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi2.jpg",
+      "egg_id": "utuh_telur004",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi3.jpg",
+      "egg_id": "utuh_telur004",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur004_sisi4.jpg",
+      "egg_id": "utuh_telur004",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi1.jpg",
+      "egg_id": "utuh_telur006",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi2.jpg",
+      "egg_id": "utuh_telur006",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi3.jpg",
+      "egg_id": "utuh_telur006",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur006_sisi4.jpg",
+      "egg_id": "utuh_telur006",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi1.jpg",
+      "egg_id": "utuh_telur030",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi2.jpg",
+      "egg_id": "utuh_telur030",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi3.jpg",
+      "egg_id": "utuh_telur030",
+      "label": "Utuh",
+      "split": "Test"
+    },
+    {
+      "filepath": "dataset\\Utuh\\telur030_sisi4.jpg",
+      "egg_id": "utuh_telur030",
+      "label": "Utuh",
+      "split": "Test"
+    }
+  ],
+  "dataset_summary": {
+    "total_foto": 250,
+    "total_telur_unik": 84,
+    "bukan_telur_foto": 44,
+    "utuh_foto": 124,
+    "utuh_telur_unik": 32,
+    "retak_foto": 82,
+    "retak_telur_unik": 40,
+    "train_foto": 179,
+    "train_telur_unik": 58,
+    "val_foto": 43,
+    "val_telur_unik": 13,
+    "test_foto": 28,
+    "test_telur_unik": 13,
+    "split_method": "per-telur (group-based via GroupShuffleSplit, 70/15/15, seed=42)"
+  }
+}
