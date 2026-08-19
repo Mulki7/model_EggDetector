@@ -8,11 +8,13 @@ import pandas as pd
 import tensorflow as tf
 # pyrefly: ignore [missing-import]
 from tensorflow.keras.applications import MobileNetV2
+# pyrefly: ignore [missing-import]
 from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 from tensorflow.keras.layers import GlobalAveragePooling2D, Dense, Dropout
 from tensorflow.keras.models import Model
 from tensorflow.keras.optimizers import Adam
 from tensorflow.keras.callbacks import EarlyStopping, ModelCheckpoint
+# pyrefly: ignore [missing-import]
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from sklearn.model_selection import GroupShuffleSplit
 from sklearn.metrics import confusion_matrix, classification_report

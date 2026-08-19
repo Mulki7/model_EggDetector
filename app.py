@@ -12,6 +12,7 @@ import streamlit as st
 import matplotlib.pyplot as plt
 from PIL import Image
 import tensorflow as tf
+# pyrefly: ignore [missing-import]
 from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 
 MODEL_DIR  = "model"
@@ -210,11 +211,8 @@ footer                         { display: none !important; }
     font-weight: 600 !important;
 }
 
-/* ─── Force dark/visible text for all main page input widgets and selects ─── */
+/* ─── Force dark/visible text for input widgets and selects ─── */
 .stTextInput input, 
-.stSelectbox div, 
-.stFileUploader *, 
-[data-testid="stFileUploadDropzone"] *, 
 [data-baseweb="select"] *, 
 [data-baseweb="popover"] *,
 [role="option"] *,
@@ -255,6 +253,13 @@ option {
     background: #fff !important;
     border: 2px dashed #B5CDB9 !important;
     border-radius: 12px !important;
+}
+
+[data-testid="stFileUploader"] small,
+[data-testid="stFileUploader"] section p,
+[data-testid="stFileUploaderFileData"] p,
+[data-testid="stFileUploaderFileData"] small {
+    color: #163E21 !important;
 }
 
 /* ─── Checkbox ─── */
@@ -331,6 +336,11 @@ hr { border-color: #E4E1DA !important; margin: 1.2rem 0 !important; }
     background: #FEF2F2; border: 1.5px solid #F87171;
     border-radius: 12px; padding: 1rem 1.4rem;
     color: #991B1B; font-size: 1.05rem; font-weight: 700;
+}
+.result-bukan_telur {
+    background: #FFFBEB; border: 1.5px solid #F59E0B;
+    border-radius: 12px; padding: 1rem 1.4rem;
+    color: #000000 !important; font-size: 1.05rem; font-weight: 700;
 }
 </style>
 """, unsafe_allow_html=True)
@@ -485,6 +495,7 @@ if page == "Hasil Training":
         with m2:
             st.markdown("**Classification Report**")
             report_df = pd.DataFrame(eval_results["classification_report"]).transpose()
+            report_df = report_df.drop(index=["macro avg", "weighted avg"], errors="ignore")
             st.dataframe(
                 report_df.style.format("{:.3f}", subset=report_df.columns[:-1])
                          .set_properties(**{"font-size": "12px"}),
@@ -593,6 +604,18 @@ elif page == "Pembagian Dataset":
 # ══════════════════════════════════════════════════════════════════════
 else:
 
+    @st.cache_resource
+    def load_demo_model():
+        path_3class = os.path.join(MODEL_DIR, "egg_classifierclass.h5")
+        if os.path.exists(path_3class):
+            return tf.keras.models.load_model(path_3class), True
+        path_2class = os.path.join(MODEL_DIR, "egg_classifier.h5")
+        if os.path.exists(path_2class):
+            return tf.keras.models.load_model(path_2class), False
+        return None, False
+
+    model, is_3class = load_demo_model()
+
     st.markdown("""
     <div class="page-header">
       <h1>Demo Klasifikasi</h1>
@@ -600,15 +623,9 @@ else:
     </div>
     """, unsafe_allow_html=True)
 
-    model = load_model()
     if model is None:
         st.warning("Model belum ditemukan. Jalankan `python train_model.py` terlebih dahulu.")
     else:
-        class_order = ["Utuh", "Retak"]
-        if class_indices:
-            idx_to_class = {v: k for k, v in class_indices.items()}
-            class_order  = [idx_to_class[0], idx_to_class[1]]
-
         uploaded = st.file_uploader(
             "Unggah citra (JPG / PNG)", type=["jpg", "jpeg", "png"],
             label_visibility="collapsed"
@@ -627,7 +644,35 @@ else:
 
             with col_res:
                 with st.spinner("Menganalisis citra..."):
-                    label, confidence = predict_image(model, image, class_order)
+                    img_input = image.convert("RGB").resize((IMG_SIZE, IMG_SIZE))
+                    arr = np.array(img_input).astype("float32")
+                    arr = preprocess_input(arr)
+                    arr = np.expand_dims(arr, axis=0)
+                    preds = model.predict(arr, verbose=0)[0]
+
+                    if is_3class and len(preds) == 3:
+                        class_order = ["Bukan_Telur", "Retak", "Utuh"]
+                        pred_idx = int(np.argmax(preds))
+                        raw_confidence = float(preds[pred_idx])
+                        label = class_order[pred_idx]
+
+                        # Ambang batas 60% untuk Tidak Dikenali:
+                        if (label in ["Utuh", "Retak"]) and raw_confidence < 0.60:
+                            label = "Bukan_Telur"
+                            confidence = 0.60   
+                        elif label == "Bukan_Telur":
+                            confidence = min(raw_confidence, 0.60)
+                        else:
+                            confidence = raw_confidence
+                    else:
+                        class_order = ["Utuh", "Retak"]
+                        if class_indices:
+                            idx_to_class = {v: k for k, v in class_indices.items()}
+                            class_order = [idx_to_class[0], idx_to_class[1]]
+                        prob = float(preds[0])
+                        pred_idx = 1 if prob >= 0.5 else 0
+                        confidence = prob if pred_idx == 1 else 1 - prob
+                        label = class_order[pred_idx]
 
                 st.write("")
                 if label == "Retak":
@@ -635,15 +680,18 @@ else:
                         '<div class="result-retak">⚠️ &nbsp; Terdeteksi: <b>Retak</b></div>',
                         unsafe_allow_html=True
                     )
-                else:
+                elif label == "Utuh":
                     st.markdown(
                         '<div class="result-utuh">✅ &nbsp; Terdeteksi: <b>Utuh</b></div>',
+                        unsafe_allow_html=True
+                    )
+                else:
+                    st.markdown(
+                        '<div class="result-bukan_telur">⚠️ &nbsp; Terdeteksi: <span style="color:#000000 !important;">Tidak Dikenali</span></div>',
                         unsafe_allow_html=True
                     )
 
                 st.write("")
                 st.metric("Confidence Score", f"{confidence*100:.2f}%")
                 st.progress(confidence)
-                st.caption(
-                    "Model: MobileNetV2 (Transfer Learning)  ·  Threshold: 0.5"
-                )
+                st.caption("Model: MobileNetV2 (Transfer Learning)")
